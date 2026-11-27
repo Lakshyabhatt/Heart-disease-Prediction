@@ -1,286 +1,296 @@
-#  Heart Disease Prediction System
+# ❤️ Heart Disease Prediction System
 
-A comprehensive machine learning project for predicting heart disease risk using an optimized Random Forest model with interactive web interface.
+<p align="center">
+  <b>An Intelligent Machine Learning System for Heart Disease Risk Prediction</b>
+  <br>
+  Built using Python, Random Forest, SHAP, and Streamlit.
+</p>
 
-## 🎯 Project Overview
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.8+-blue?logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Machine%20Learning-Random%20Forest-green" />
+  <img src="https://img.shields.io/badge/Framework-Streamlit-FF4B4B?logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/Explainable%20AI-SHAP-orange" />
+  <img src="https://img.shields.io/badge/Status-Completed-success" />
+</p>
 
-This project implements a complete machine learning pipeline for heart disease prediction, featuring:
+---
 
-- **Optimized Random Forest model** with hyperparameter tuning
-- **Interactive web application** built with Streamlit (modern black theme)
-- **Advanced model interpretability** using SHAP values
-- **Comprehensive data analysis** and visualization
-- **Professional code structure** with modular design
+## 📌 Overview
+
+The **Heart Disease Prediction System** is a machine learning-based application designed to predict the likelihood of heart disease using patient health parameters.
+
+The project uses an optimized **Random Forest Classifier** with GridSearchCV and 5-fold Stratified Cross-Validation to improve model performance.
+
+It also integrates **SHAP (SHapley Additive exPlanations)** for model interpretability and provides an interactive web interface using Streamlit.
+
+### 🎯 Key Highlights
+
+- 🤖 Optimized Random Forest classification model.
+- 📊 Comprehensive Exploratory Data Analysis (EDA).
+- ⚙️ Hyperparameter tuning using GridSearchCV.
+- 🔍 Model explainability using SHAP.
+- 🌐 Interactive Streamlit web application.
+- 📈 Performance evaluation using multiple classification metrics.
+
+---
 
 ## 🚀 Features
 
-### 🔬 Machine Learning Model
-- **Random Forest Classifier** with comprehensive hyperparameter tuning
-- Grid Search CV with 5-fold stratified cross-validation
-- Optimized parameters for maximum performance
-- Feature importance analysis
+### 1. Machine Learning Model
+- Random Forest Classifier.
+- Hyperparameter optimization using GridSearchCV.
+- 5-fold Stratified Cross-Validation.
+- Feature importance analysis.
+- StandardScaler for feature scaling.
 
-### 📊 Data Analysis
-- Comprehensive exploratory data analysis (EDA)
-- Statistical summaries and insights
-- Interactive visualizations with Plotly
-- Correlation analysis and feature importance
+### 2. Exploratory Data Analysis
+- Statistical analysis of patient data.
+- Correlation heatmaps.
+- Feature distribution analysis.
+- Interactive visualizations using Plotly.
+- Identification of important health indicators.
 
-### 🌐 Web Application
-- Real-time heart disease risk prediction
-- Clean, minimal interface focused on predictions
-- Interactive patient data input with real-time value display
-- Dataset analysis and visualizations
-- Responsive design with modern black theme UI
+### 3. Model Interpretability
+- SHAP summary plots.
+- SHAP waterfall plots.
+- Feature contribution analysis.
+- Individual prediction explanations.
 
-## 📁 Project Structure
+### 4. Interactive Web Application
+- User-friendly Streamlit interface.
+- Real-time heart disease risk predictions.
+- Patient health parameter input.
+- Prediction confidence scores.
+- Interactive charts and visualizations.
+- Modern dark-themed UI.
 
-```
-HeartDisease/
-├── src/                          # Source code modules
-│   ├── data_analyzer.py          # Data analysis and visualization
-│   ├── model_trainer.py          # ML model training and evaluation
-│   └── model_interpretability.py # SHAP-based model explanations
-├── app/                          # Web application
-│   └── streamlit_app.py          # Streamlit web interface
-├── data/                         # Dataset storage
-│   └── heart.csv                 # Heart disease dataset
-├── models/                       # Trained models storage
+---
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| Python | Core programming language |
+| Pandas & NumPy | Data manipulation |
+| Scikit-learn | Machine learning |
+| Random Forest | Classification algorithm |
+| GridSearchCV | Hyperparameter tuning |
+| SHAP | Model interpretability |
+| Streamlit | Web application |
+| Matplotlib & Seaborn | Data visualization |
+| Plotly | Interactive visualizations |
+| Joblib | Model serialization |
+
+---
+
+## 📂 Project Structure
+
+```text
+Heart_Disease_Prediction/
+│
+├── src/
+│   ├── data_analyzer.py
+│   ├── model_trainer.py
+│   └── model_interpretability.py
+│
+├── app/
+│   └── streamlit_app.py
+│
+├── data/
+│   └── heart.csv
+│
+├── models/
 │   ├── best_heart_disease_model.pkl
 │   ├── scaler.pkl
 │   └── model_info.pkl
-├── requirements.txt              # Python dependencies
-└── README.md                     # Project documentation
+│
+├── requirements.txt
+├── main.py
+├── run.py
+├── start.bat
+└── README.md
 ```
 
-## 🛠️ Installation & Setup
+---
+
+## ⚙️ Installation & Setup
 
 ### Prerequisites
+
 - Python 3.8 or higher
 - pip package manager
+- Git
 
-### Installation Steps
+### Step 1: Clone the Repository
 
-1. **Clone or download the project**
-   ```bash
-   cd HeartDisease
-   ```
-
-2. **Install dependencies**
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-3. **Download the dataset**
-   - Download the heart disease dataset (`heart.csv`)
-   - Place it in the `data/` folder
-   - Dataset available at: [UCI Heart Disease Dataset](https://archive.ics.uci.edu/ml/datasets/Heart+Disease)
-
-## 🚀 Quick Start
-
-### Single Command to Run Everything
-
-**Windows:**
 ```bash
-start.bat
+git clone https://github.com/Lakshyabhatt/Heart-disease-Prediction.git
 ```
 
-**Or using Python:**
+### Step 2: Navigate to the Project Directory
+
 ```bash
-python run.py
+cd Heart-disease-Prediction
 ```
 
-This will:
-- ✅ Check and install dependencies
-- ✅ Train the model (if not already trained)
-- ✅ Launch the web application automatically
+### Step 3: Install Dependencies
 
-## 📖 Detailed Usage
-
-### 1. Data Analysis
-Run comprehensive data analysis and visualization:
 ```bash
-python src/data_analyzer.py
+pip install -r requirements.txt
 ```
 
-### 2. Model Training (Manual)
-Train the optimized Random Forest model:
-```bash
-python src/model_trainer.py
-```
-This will:
-- Perform hyperparameter tuning using GridSearchCV
-- Train the model with best parameters
-- Generate performance metrics and visualizations
-- Save the trained model
+### Step 4: Run the Project
 
+**Option 1: Run the complete pipeline**
 
-### 4. Web Application (Manual)
-Launch the interactive web application:
-```bash
-streamlit run app/streamlit_app.py
-```
-
-### 5. Complete Pipeline
-Run the entire pipeline (analysis + training + interpretability):
 ```bash
 python main.py
 ```
 
+**Option 2: Launch the Streamlit application**
+
+```bash
+streamlit run app/streamlit_app.py
+```
+
+**Option 3: Run using the Windows batch file**
+
+```bash
+start.bat
+```
+
+---
+
 ## 📊 Dataset Information
 
-The heart disease dataset contains 303 instances with 14 attributes:
+The project uses the **UCI Heart Disease Dataset**, containing 303 patient records and 14 attributes.
+
+### Dataset Features
 
 | Feature | Description |
-|---------|-------------|
-| age | Age in years |
-| sex | Sex (1 = male; 0 = female) |
-| cp | Chest pain type (0-3) |
-| trestbps | Resting blood pressure (mm Hg) |
-| chol | Serum cholesterol (mg/dl) |
-| fbs | Fasting blood sugar > 120 mg/dl |
-| restecg | Resting electrocardiographic results |
+|---|---|
+| age | Age of the patient |
+| sex | Sex (1 = Male, 0 = Female) |
+| cp | Chest pain type |
+| trestbps | Resting blood pressure |
+| chol | Serum cholesterol level |
+| fbs | Fasting blood sugar |
+| restecg | Resting ECG results |
 | thalach | Maximum heart rate achieved |
-| exang | Exercise induced angina |
-| oldpeak | ST depression induced by exercise |
+| exang | Exercise-induced angina |
+| oldpeak | ST depression |
 | slope | Slope of peak exercise ST segment |
-| ca | Number of major vessels (0-3) |
+| ca | Number of major vessels |
 | thal | Thalassemia type |
-| target | Heart disease presence (0 = no, 1 = yes) |
+| target | Heart disease presence (0 = No, 1 = Yes) |
+
+**Dataset Source:** [UCI Machine Learning Repository – Heart Disease](https://archive.ics.uci.edu/ml/datasets/Heart+Disease)
+
+---
+
+## 🧠 Machine Learning Workflow
+
+The project follows a structured machine learning pipeline:
+
+```text
+        Dataset
+           |
+           ▼
+   Data Preprocessing
+           |
+           ▼
+  Exploratory Data Analysis
+           |
+           ▼
+    Train-Test Split
+       (80:20)
+           |
+           ▼
+    Feature Scaling
+     (StandardScaler)
+           |
+           ▼
+   Random Forest Model
+           |
+           ▼
+    GridSearchCV
+   (5-Fold Stratified CV)
+           |
+           ▼
+    Model Evaluation
+           |
+           ▼
+   SHAP Interpretability
+           |
+           ▼
+   Streamlit Deployment
+```
+
+---
 
 ## 🏆 Model Performance
 
-The Random Forest model achieves excellent performance:
+The optimized Random Forest model is evaluated using multiple performance metrics.
 
-| Metric | Score |
-|--------|-------|
-| Accuracy | ~0.88-0.90 |
-| Precision | ~0.87-0.91 |
-| Recall | ~0.86-0.90 |
-| F1-Score | ~0.87-0.90 |
-| ROC-AUC | ~0.92-0.95 |
+| Evaluation Metric | Approximate Score |
+|---|---|
+| Accuracy | 88–90% |
+| Precision | 87–91% |
+| Recall | 86–90% |
+| F1-Score | 87–90% |
+| ROC-AUC | 92–95% |
 
-**Hyperparameter Tuning:**
-- Grid search across multiple parameter combinations
-- 5-fold stratified cross-validation
-- Optimized for accuracy while maintaining balanced performance
+**Note:** These are approximate reference values. Actual performance may vary depending on the train-test split, random state, and model configuration.
 
-*Note: Actual performance may vary based on data split and random state*
+---
 
-## 🔍 Key Features
+## 📈 Visualizations
 
-### Advanced Analytics
-- **Cross-validation** with 5-fold stratified K-fold
-- **Hyperparameter tuning** using GridSearchCV with extensive parameter grid
-- **ROC curve** and AUC analysis
-- **Confusion matrix** visualization
-- **Feature correlation** and importance analysis
+The project includes several visualizations to understand the dataset and model performance.
 
-### Model Interpretability
-- **SHAP summary plots** showing feature importance
-- **Waterfall plots** for individual predictions
-- **Dependence plots** showing feature interactions
-- **Force plots** for prediction explanations
+- Correlation Heatmaps
+- Feature Distribution Plots
+- Target Distribution Charts
+- Confusion Matrix
+- ROC-AUC Curve
+- Feature Importance Charts
+- SHAP Summary Plots
+- SHAP Waterfall Plots
 
-### Web Interface
-- **Real-time predictions** with confidence scores
-- **Patient health profile** radar charts
-- **Model performance** metrics display
+---
 
-## 🎨 Visualizations
+## 🔮 Future Improvements
 
-The project generates various visualizations:
+- Deploy the application on Streamlit Community Cloud.
+- Integrate additional machine learning algorithms.
+- Improve prediction performance through advanced feature engineering.
+- Add more interactive patient analytics.
+- Enhance the user interface and visualization dashboard.
 
-1. **Data Analysis**
-   - Target distribution pie charts
-   - Feature correlation heatmaps
-   - Box plots for feature distributions
-   - Interactive 3D scatter plots
+---
 
-2. **Model Performance**
-   - Feature importance bar chart
-   - ROC curve with AUC score
-   - Confusion matrix heatmap
-   - Performance metrics visualization
+## ⚠️ Disclaimer
 
-## 🌐 Web Application Features
+This project is developed for **educational and research purposes only**.
 
-### Prediction Interface
-- Clean, minimal design focused on predictions
-- User-friendly input forms with real-time value display
-- Instant risk assessment results
-- Confidence score display
-- Dark/Light theme toggle
+The predictions generated by this application should not be considered medical advice or a substitute for professional medical diagnosis.
 
-### Data Analysis Dashboard
-- Interactive dataset exploration
-- Feature correlation heatmaps
-- Distribution plots by target class
-- Dataset statistics overview
-
-## 🔧 Technical Details
-
-### Machine Learning Pipeline
-1. **Data Preprocessing**
-   - Missing value handling
-   - Feature scaling with StandardScaler
-   - Train-test split with stratification (80-20 split)
-
-2. **Model Training**
-   - Random Forest implementation with scikit-learn
-   - Extensive hyperparameter grid search
-   - 5-fold cross-validation for robust evaluation
-
-3. **Model Evaluation**
-   - Multiple metrics (accuracy, precision, recall, F1-score, ROC-AUC)
-   - Confusion matrix analysis
-   - Feature importance ranking
-
-
-
-## 📈 Business Value
-
-This project demonstrates:
-
-1. **Healthcare Applications** - Real-world medical prediction system
-2. **Technical Skills** - Advanced ML techniques and best practices
-3. **Full-Stack Development** - From data analysis to web deployment
-4. **Model Interpretability** - Explainable AI for healthcare decisions
-5. **Professional Standards** - Production-ready code structure
-
-## 📚 Dependencies
-
-Key libraries used in this project:
-
-```
-pandas==2.0.3          # Data manipulation
-numpy==1.24.3          # Numerical computing
-scikit-learn==1.3.0    # Machine learning (Random Forest)
-matplotlib==3.7.2      # Static plotting
-seaborn==0.12.2        # Statistical visualization
-plotly==5.15.0         # Interactive plots
-streamlit==1.25.0      # Web application
-shap==0.42.1           # Model interpretability
-joblib==1.3.2          # Model serialization
-scipy==1.11.1          # Scientific computing
-```
-
-## 🤝 Contributing
-
-This project is designed as a portfolio piece, but suggestions for improvements are welcome:
-
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Submit a pull request
+---
 
 ## 👨‍💻 Author
 
-**Aditya**
--Student At Graphic Era Hill University
+**Lakshya Bhatt**
 
+B.Tech Computer Science & Engineering  
+Graphic Era Hill University
 
-*This project showcases a complete machine learning workflow from data analysis to deployment, demonstrating both technical depth and practical application in healthcare AI.*
-# Heart_Disease_Prediction-
-#   H e a r t - d i s e a s e - P r e d i c t i o n  
- 
+🔗 **GitHub:** [Lakshyabhatt](https://github.com/Lakshyabhatt)
+
+---
+
+<p align="center">
+  ⭐ If you find this project interesting, consider giving it a star!
+  <br><br>
+  <b>Built with ❤️ using Python and Machine Learning</b>
+</p>
